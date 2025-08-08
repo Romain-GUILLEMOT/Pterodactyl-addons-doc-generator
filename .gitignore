@@ -1,0 +1,18 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Environnements virtuels
+.venv/
+env/
+venv/
+
+# Fichiers générés
+*.html
+
